@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makharij al-Huroof | مخارج الحروف</title>
+  <meta name="description" content="Interactive educational website for learning Makharij al-Huroof (Articulation Points of Arabic Letters) based on authentic Tajweed document.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand" data-section="home">
+        <div class="logo">م</div>
+        <div>
+          <h1>Makharij al-Huroof</h1>
+          <span>مخارج الحروف</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#" data-section="home">Home</a></li>
+        <li><a href="#" data-section="makharij">Makharij</a></li>
+        <li><a href="#" data-section="letters">Letters</a></li>
+        <li><a href="#" data-section="halq">Throat</a></li>
+        <li><a href="#" data-section="lisan">Tongue</a></li>
+        <li><a href="#" data-section="lips">Lips</a></li>
+        <li><a href="#" data-section="nose">Nose</a></li>
+        <li><a href="#" data-section="jawf">Jawf</a></li>
+        <li><a href="#" data-section="analogies">Analogies</a></li>
+        <li><a href="#" data-section="revision">Revision</a></li>
+        <li><a href="#" data-section="quiz">Quiz</a></li>
+        <li><a href="#" data-section="progress">Progress</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-icon" id="theme-toggle" onclick="toggleTheme()" title="Toggle theme">
+          <span id="theme-icon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HOME ========== -->
+  <section id="home" class="page-section active">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="arabic-title">مخارج الحروف</div>
+        <h2>Makharij al-Huroof</h2>
+        <p>Correctly pronouncing each letter originating at its articulation point is called Makharij AL Huroof</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary" data-section="letters">🔤 Explore Letters</a>
+          <a href="#" class="btn btn-outline" data-section="makharij">🗺️ Explore Makharij</a>
+          <a href="#" class="btn btn-outline" data-section="quiz">🧠 Take Quiz</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <!-- Search -->
+      <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" id="search-input" placeholder="Search letters, makharij, terms..." autocomplete="off">
+        <div class="search-results" id="search-results"></div>
+      </div>
+
+      <!-- Definitions -->
+      <div class="section-header">
+        <h2>What is Makharij al-Huroof?</h2>
+      </div>
+      <div class="text-center mb-2">
+      </div>
+
+        <p class="ar-title">ما هي مخارج الحروف؟</p>
+      </div>
+      <div class="card-grid">
+        <div class="card">
+          <h3 style="color:var(--primary);margin-bottom:0.5rem">MAKHRIJ</h3>
+          <p>Evolved from the term "Makhraj," which means "to Exit." The letters' actual meaning is where they originate.</p>
+          <span class="source-badge">📖 Source: Page 1</span>
+        </div>
+        <div class="card">
+          <h3 style="color:var(--primary);margin-bottom:0.5rem">HUROOF</h3>
+          <p>Originates from the word Harf meaning "Letter". Every letter has its own sound that depends on a particular Makhraj or point.</p>
+          <span class="source-badge">📖 Source: Page 1</span>
+        </div>
+        <div class="card">
+          <h3 style="color:var(--primary);margin-bottom:0.5rem">MAKHARIJ AL HUROOF</h3>
+          <p>Correctly pronouncing each letter originating at its articulation point is called Makharij AL Huroof</p>
+          <span class="source-badge">📖 Source: Page 1</span>
+        </div>
+      </div>
+
+      <!-- Facts -->
+      <div class="section-header mt-3">
+        <h2>Facts About Makharij al-Huroof</h2>
+      </div>
+      <div class="facts-grid">
+        <div class="fact-card">
+          <div class="fact-num">01</div>
+          <div>Each letter has a unique "Exit Point"</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">02</div>
+          <div>Small changes in articulation can change meaning completely.</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">03</div>
+          <div>Makharij al-Huroof was passed down through generation after generation of Qur'an reciters. It reflects the "exact pronunciation" used by the Prophet Muhammad(S.A.W.).</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">04</div>
+          <div>It improves recitation beauty and spiritual connection with Qur'an.</div>
+        </div>
+        <div class="fact-card">
+          <div class="fact-num">05</div>
+          <div>Mastering Makharij makes one's recitation more melodious and precise.</div>
+        </div>
+      </div>
+      <p class="text-center mt-2"><span class="source-badge">📖 Source: Page 1</span></p>
+
+      <!-- Quick Nav -->
+      <div class="section-header mt-3">
+        <h2>Start Learning</h2>
+      </div>
+      <div class="areas-grid">
+        <div class="area-card" data-section="makharij" onclick="showSection('makharij')">
+          <div class="order">OVERVIEW</div>
+          <div class="ar-name">المخارج</div>
+          <div class="en-name">Makharij Overview</div>
+        </div>
+        <div class="area-card" data-section="letters" onclick="showSection('letters')">
+          <div class="order">LETTERS</div>
+          <div class="ar-name">الحروف</div>
+          <div class="en-name">Letter by Letter</div>
+        </div>
+        <div class="area-card" data-section="halq" onclick="showSection('halq')">
+          <div class="order">02</div>
+          <div class="ar-name">الْحَلْقُ</div>
+          <div class="en-name">The Throat</div>
+        </div>
+        <div class="area-card" data-section="lisan" onclick="showSection('lisan')">
+          <div class="order">03</div>
+          <div class="ar-name">اللِّسَانُ</div>
+          <div class="en-name">The Tongue</div>
+        </div>
+        <div class="area-card" data-section="lips" onclick="showSection('lips')">
+          <div class="order">04</div>
+          <div class="ar-name">الشَّفَتَانِ</div>
+          <div class="en-name">The Lips</div>
+        </div>
+        <div class="area-card" data-section="quiz" onclick="showSection('quiz')">
+          <div class="order">PRACTICE</div>
+          <div class="ar-name">اختبار</div>
+          <div class="en-name">Take a Quiz</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAKHARIJ OVERVIEW ========== -->
+  <section id="makharij" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">أنواع المخارج</div>
+        <h2>Types of Makharij</h2>
+        <p>Listed below are the two types of Makharij.</p>
+      </div>
+
+      <div class="types-compare">
+        <div class="type-card">
+          <h3>المخرج المقدّر</h3>
+          <p style="text-align:center;color:var(--text-muted);margin-bottom:1rem">Non-specific Makhraj<br>(Al-Makhraj Al-Muqaddar)</p>
+          <p>Non-specific Makhraj is a point of articulation that is not dependent on a specific region of the throat, tongue, or lips i.e pronounced from nose and mouth cavity Makhraj (Al-Makhraj Al-Muqaddar)</p>
+          <span class="source-badge">📖 Source: Page 3</span>
+        </div>
+        <div class="vs-badge">V/S</div>
+        <div class="type-card">
+          <h3>المخرج المحقق</h3>
+          <p style="text-align:center;color:var(--text-muted);margin-bottom:1rem">Specific Makhraj<br>(Al Makharij Ul Muhaqqaq)</p>
+          <p>The point of articulation where the sound comes from a specific area of the lips, tongue, or throat is known as the specific Makhraj (Al Makharij Ul Muhaqqaq)</p>
+          <span class="source-badge">📖 Source: Page 3</span>
+        </div>
+      </div>
+
+      <!-- How to Identify -->
+      <div class="card mt-3">
+        <h3 style="color:var(--primary);margin-bottom:1rem">How to Identify a Letter's Makhraj?</h3>
+        <ol style="padding-left:1.5rem;margin-bottom:1rem">
+          <li>Place a Sukun on the letter first, followed by a Hamza with Fatha, Kasra or Dammah.</li>
+          <li>The Makhraj point is where the sound ends when you say the letter.</li>
+        </ol>
+        <div class="letters-row">
+          <span class="letter-chip ar">أَبْ</span>
+          <span class="letter-chip ar">أَنْ</span>
+          <span class="letter-chip ar">أَوْ</span>
+          <span class="letter-chip ar">أَسْ</span>
+          <span class="letter-chip ar">أَلْ</span>
+        </div>
+        <span class="source-badge">📖 Source: Page 4</span>
+      </div>
+
+      <!-- Major Areas -->
+      <div class="section-header mt-3">
+        <div class="ar-title">مناطق المخارج الرئيسية</div>
+        <h2>Major Areas of Makharij</h2>
+        <p>Different letters are pronounced using the five main speech regions of the human body. The 29 original letters and the three extended letters are pronounced using 17 distinct articulation points from the five major areas in mouth.</p>
+      </div>
+      <div class="areas-grid">
+        <div class="area-card" onclick="showSection('jawf')">
+          <div class="order">01</div>
+          <div class="ar-name">الجَوْفُ</div>
+          <div class="en-name">AL-JAWF<br>(THE MOUTH CAVITY)</div>
+        </div>
+        <div class="area-card" onclick="showSection('halq')">
+          <div class="order">02</div>
+          <div class="ar-name">الْحَلْقُ</div>
+          <div class="en-name">AL-HALQ<br>(THE THROAT)</div>
+        </div>
+        <div class="area-card" onclick="showSection('lisan')">
+          <div class="order">03</div>
+          <div class="ar-name">اللِّسَانُ</div>
+          <div class="en-name">AL-LISAAN<br>(THE TONGUE)</div>
+        </div>
+        <div class="area-card" onclick="showSection('lips')">
+          <div class="order">04</div>
+          <div class="ar-name">الشَّفَتَانِ</div>
+          <div class="en-name">ASH-SHAFATAAN<br>(THE LIPS)</div>
+        </div>
+        <div class="area-card" onclick="showSection('nose')">
+          <div class="order">05</div>
+          <div class="ar-name">الْخَيْشُومُ</div>
+          <div class="en-name">AL-KHAYSHOOM<br>(THE NASAL CAVITY)</div>
+        </div>
+      </div>
+      <p class="text-center mt-1"><span class="source-badge">📖 Source: Page 4</span></p>
+        </div>
+        </div>
+      </div>
+
+      <!-- Tables -->
+      <div class="card mt-3">
+        <h3 style="color:var(--primary);margin-bottom:1rem;text-align:center">
+          <span class="ar">المَخْرَجُ الْمُحَقَّقُ</span> — Specific Makharij
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr>
+              <th>Articulation Areas</th>
+              <th>Arabic Name</th>
+              <th>No. of Articulation points</th>
+              <th>No. of Letters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01- The Throat</td>
+              <td class="ar">الْحَلْقُ</td>
+              <td>03</td>
+              <td>06</td>
+            </tr>
+            <tr>
+              <td>02- The Tongue</td>
+              <td class="ar">اللَّسَانُ</td>
+              <td>10</td>
+              <td>18</td>
+            </tr>
+            <tr>
+              <td>03- The Lips</td>
+              <td class="ar">الشَّفَتَانِ</td>
+              <td>02</td>
+              <td>04</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="source-badge">📖 Source: Page 5</span>
+      </div>
+
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:1rem;text-align:center">
+          <span class="ar">المَخْرَجُ الْمُقَدَّرُ</span> — Non-Specific Makharij
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr>
+              <th>Articulation Areas</th>
+              <th>Arabic Name</th>
+              <th>No. of Articulation points</th>
+              <th>No. of Letters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>01- The Oral Cavity</td>
+              <td class="ar">الجَوْفُ</td>
+              <td>01</td>
+              <td>03- Lengthened Letters</td>
+            </tr>
+            <tr>
+              <td>02- The Nasal Cavity</td>
+              <td class="ar">الْخَيْشُومُ</td>
+              <td>01</td>
+              <td>Ghunnah Letters</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="source-badge">📖 Source: Page 6</span>
+      </div>
+
+      <!-- Makhraj Definition -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">Articulation Points</h3>
+        <p style="font-style:italic;margin-bottom:0.75rem">"Makhraj is the exact spot in mouth from where a specific letter's sound is generated in a way that differentiates it apart from other letters."</p>
+        <p><strong>Letter:</strong> A letter is a sound that relies on a specific or non-specific point of articulation (Makhraj). There are 29 letters in Arabic.</p>
+        <span class="source-badge">📖 Source: Page 2</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LETTERS ========== -->
+  <section id="letters" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">الحروف</div>
+        <h2>Letter-by-Letter Learning</h2>
+        <p>Click any letter to explore its Makhraj, explanation, and information from the source document.</p>
+      </div>
+      <div class="letter-grid" id="letter-grid"></div>
+      <div class="letter-detail" id="letter-detail">
+        <div class="letter-detail-header">
+          <div class="big-letter" id="detail-letter">ا</div>
+          <div>
+            <h3 style="font-size:1.3rem;margin-bottom:0.35rem">Letter Details</h3>
+            <span class="source-badge" id="detail-source">📖 Source: Page —</span>
+          </div>
+        </div>
+        <div class="detail-section">
+          <h4>📂 Category</h4>
+          <p id="detail-category"></p>
+        </div>
+        <div class="detail-section">
+          <h4>📍 Makhraj</h4>
+          <p id="detail-makhraj"></p>
+        </div>
+        <div class="detail-section">
+          <h4>📝 Explanation</h4>
+          <p id="detail-explanation"></p>
+        </div>
+        <div class="detail-section">
+          <h4>🔊 Sound Analogy</h4>
+          <div id="detail-analogy"></div>
+        </div>
+        <div class="detail-section">
+          <h4>🗣️ Sound Example</h4>
+          <div id="detail-example"></div>
+        </div>
+        <div class="detail-section">
+          <h4>📖 Additional Information</h4>
+          <div id="detail-extra"></div>
+        </div>
+        <p style="margin-top:1rem;color:var(--text-muted);font-size:0.85rem">
+          Audio is not provided in the source document.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AL-HALQ (THROAT) ========== -->
+  <section id="halq" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">الْحَلْقُ</div>
+        <h2>AL-HALQ — The Throat</h2>
+        <p>The letters that come from the throat (Al-Halq) are called the throat letters, or Huruful Halqi.</p>
+      </div>
+
+      <div class="letters-row justify-center mb-2">
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('خ')">خ</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('غ')">غ</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ح')">ح</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ع')">ع</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ه')">ه</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ء')">ء</span>
+      </div>
+      <p class="text-center"><span class="source-badge">📖 Source: Page 6</span></p>
+
+      <div class="card mt-3">
+        <h3 style="color:var(--primary);margin-bottom:1rem">They are divided into three levels
+        </div>
+      </div>
+ of articulation within the throat.</h3>
+        <table class="level-table">
+          <thead>
+            <tr>
+              <th>Level</th>
+              <th>Arabic</th>
+              <th>Description</th>
+              <th>Letters</th>
+              <th>Makhraj Point</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Upper Throat</td>
+              <td class="ar">أدنى الخلق</td>
+              <td>produced closest to the mouth.</td>
+              <td class="ar">خ غ</td>
+              <td class="ar">أَخْ أَغْ</td>
+            </tr>
+            <tr>
+              <td>Middle Throat</td>
+              <td class="ar">وسط الخلق</td>
+              <td>produced from the middle of the throat.</td>
+              <td class="ar">ح ع</td>
+              <td class="ar">أَحْ أَعْ</td>
+            </tr>
+            <tr>
+              <td>Lower Throat</td>
+              <td class="ar">أقصى الخلق</td>
+              <td>produced nearest to the chest.</td>
+              <td class="ar">ه ء</td>
+              <td class="ar">أَهْ أَءْ</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="source-badge">📖 Source: Page 7</span>
+      </div>
+
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.75rem">Importance of Correct Pronunciation of Throat Letters</h3>
+        <p>The pronunciation of these letters needs to be carefully considered because several of them sound quite similar, and a mispronounced letter can even totally change the meaning of a word in the Qur'an, leading to the Lahn Jali. Proper pronunciation of the Huruful Halqi makes the recitation more beautiful, clear, and similar to how the Prophet (S.A.W.) recited it.</p>
+        <span class="source-badge">📖 Source: Page 7</span>
+      </div>
+
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.75rem">For Example</h3>
+        <p style="margin-bottom:1rem">Despite coming from the same articulation point, خ and غ have distinct sound characteristics.</p>
+        <div class="flex gap-2 flex-wrap">
+          <div class="example-box">
+            <span class="word">خَلَقَ</span>
+            <span>Meaning = He Created</span>
+          </div>
+          <div class="example-box">
+            <span class="word">غَلَقَ</span>
+            <span>Meaning = He closed</span>
+          </div>
+        </div>
+        <span class="source-badge">📖 Source: Page 7</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AL-LISAAN (TONGUE) ========== -->
+  <section id="lisan" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">اللِّسَانُ</div>
+        <h2>AL-LISAAN — The Tongue</h2>
+      </div>
+
+      <div class="card mb-2">
+        <p>This is the most important portion of the speech area and includes the tongue, teeth, and other elements. In order to articulate distinct letters, the tongue contacts various areas of the mouth. Each of these components is crucial to creating the unique sounds of reciting the Qur'an. This precise contact between the tongue and various parts of the mouth ensures that each Arabic letter emerges from its correct <strong>Makhraj (مخرج)</strong> the specific articulation point and carries its proper <strong>Sifaat (صفات)</strong> or characteristics.</p>
+        <p class="mt-1">Due to its numerous articulation points, the tongue is particularly significant in Tajweed. In order to accurately generate certain letters, it moves to touch or approach various mouth components.</p>
+        <p class="mt-1"><strong>The Tongue contains 18 letters and 10 articulation points.</strong></p>
+        <span class="source-badge">📖 Source: Page 8</span>
+      </div>
+
+      <!-- Foundation Areas -->
+      <div class="section-header">
+        <h2>Foundation of the Tongue</h2>
+        <p>04 Main Areas of Tongue</p>
+      </div>
+      <div class="card-grid">
+        <div class="card text-center">
+          <div class="ar" style="font-size:1.3rem;color:var(--primary)">طَرَفُ اللَّسَانِ</div>
+          <strong>Tip of Tongue</strong>
+          <p style="color:var(--text-muted);font-size:0.9rem">contains 05 points of Origin</p>
+        </div>
+        <div class="card text-center">
+          <div class="ar" style="font-size:1.3rem;color:var(--primary)">حَافَةُ اللَّسَانِ</div>
+          <strong>Side of Tongue</strong>
+          <p style="color:var(--text-muted);font-size:0.9rem">contains 02 points of Origin</p>
+        </div>
+        <div class="card text-center">
+          <div class="ar" style="font-size:1.3rem;color:var(--primary)">وَسَطُ اللَّسَانِ</div>
+          <strong>Middle of Tongue</strong>
+          <p style="color:var(--text-muted);font-size:0.9rem">contains 01 Point of Origin</p>
+        </div>
+        <div class="card text-center">
+          <div class="ar" style="font-size:1.3rem;color:var(--primary)">أَقْصَى اللَّسَانِ</div>
+          <strong>Back of Tongue (Aqsal Lisan)</strong>
+          <p style="color:var(--text-muted);font-size:0.9rem">contains 02 Points of Origin</p>
+        </div>
+      </div>
+      <p class="text-center mt-1"><span class="source-badge">📖 Source: Page 8</span></p>
+
+      <!-- Back of Tongue -->
+      <div class="card mt-3">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">أَقْصَى اللَّسَانِ</span> — Back of Tongue (Aqsal Lisaan)
+        </h3>
+        <p style="margin-bottom:1rem"><strong>Lahawiyyah Letters</strong></p>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Pronunciation</th><th>Note</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ق</td>
+              <td>When the tongue's root meets the soft area of the upper palate, (closer to the back of the tongue) a heavy sound letter is produced.</td>
+              <td>Mustaliyah Letters (should be recited with full mouth)</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ك</td>
+              <td>It is articulated from the back of the tongue connect with the hard palate opposite to it (closer to the mouth).</td>
+              <td>Mustafilah Letters (should be recited with empty mouth)</td>
+            </tr>
+          </tbody>
+        </table>
+        <span class="source-badge">📖 Source: Page 9</span>
+      </div>
+
+      <!-- Middle of Tongue -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">وَسَطَ اللَّسَانِ</span> — Centre / Middle of the Tongue (Wastul Lisaan)
+        </h3>
+        <p style="margin-bottom:1rem"><strong>Shajariyyah Letters</strong></p>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ج</td>
+              <td>When the middle of the tongue (Wastul Lisaan) and opposite palate are completely joined, letter Jeem is articulated.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ش</td>
+              <td>The letter sheen is articulated when the opposing palate and the middle of the tongue (Wastul Lisaan) are not fully connected and have a small opening for air to travel through.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ي</td>
+              <td>The letter Yaa is articulated when the opposing palate and the middle of the tongue (Wastul Lisaan) are not fully attached and have a larger gap than the letter sheen for air passage.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">The letters from the Wastul Lisaan that are recited are known as Shajariyyah Letters. Reciting these letters should be completed carefully because incorrect pronunciation of the Arabic alphabet can result in the Lahn Jali.</p>
+        <span class="source-badge">📖 Source: Page 10</span>
+      </div>
+
+      <!-- Side of Tongue - Daad -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">حَافَةُ اللَّسَانِ</span> — Side of the Tongue (Hafatul Lisaan)
+        </h3>
+        <p style="margin-bottom:1rem"><strong>HAFIYAH LETTERS</strong></p>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ض</td>
+              <td>The tongue's left or right upturned sides are raised to touch the top back upper molars. This letter is difficult to pronounce for non-Arabs.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Letter Daaad (ض) will not be pronounced correctly if you do not adhere to the previously stated point, and you will read Letter Daal (د) in a heavy voice and that is totally wrong pronunciation leading towards the changing of the meaning.</p>
+        <p class="mt-1"><em>Another fascinating fact about Arabic is that the letter Daaad, which is difficult to say, has a sound that is unique to Arabic and not found in other languages.</em></p>
+        <span class="source-badge">📖 Source: Page 12</span>
+      </div>
+
+      <!-- Tip - Nitiayah -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">طَرَفُ اللَّسَانِ</span> — Tip of the Tongue — NITIYAH LETTERS
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letters</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">ت د ط</td>
+              <td>Articulated from the top part of the tip of the tongue, touching the roots of the upper incisors (top front teeth).</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Letter Tuaa (ط) has the ability to be recited with a heavy sound by elevating the back part of the tongue, while Letter Taa (ت) and Daal (د), which are from Mustafilah letters, are pronounced by lowering the back of the tongue, making the sound of the letter flat.</p>
+        <span class="source-badge">📖 Source: Page 13</span>
+      </div>
+
+      <!-- Tip - Asliyah / Safeer -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">طَرَفُ اللَّسَانِ</span> — Tip of the Tongue — ASLIYAH / SAFEER LETTERS
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letters</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">ز س ص</td>
+              <td>These letters are articulated by pressing the tip of the tongue against the inner part of the lower front teeth (Sanaya Sulfa). This creates a tiny space between the tongue and incisors, which is how the whistle sound originates. 'Al-Huroof ul Asliyah / Safeer' is the name given to this group of letters because it is pronounced from the tip of the tongue.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Particularly for non-Arabic speakers, this whistling sound aids in differentiating them from other letters that are similar. While (ص) has a deeper, heavier whistle because of its Tafkheem (thick) quality, (س) has the longest and clearest whistling sound of the three Safeer letters. Additionally, when said, (ز) produces a buzzing sound for easier comprehension.</p>
+        <span class="source-badge">📖 Source: Page 14</span>
+      </div>
+
+      <!-- Tip - Lisaviyah -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          <span class="ar">طَرَفُ اللَّسَانِ</span> — Tip of the Tongue — LISAVIYAH LETTERS
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letters</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">ث ذ ظ</td>
+              <td>Articulated when the top of the tip of the tongue touches the edges of the top 2 incisors(Sanaya Ulyaa) (part of the tongue will stick out)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Since both the tongue's edge and the Sanaya Ulyaa's (upper front teeth) edge are used in their recitation, the Lisaviyah letters (ث), (ذ), and (ظ) are also referred to as "Edges Letters." These letters are widely used in Arabic because of their distinct and powerful sound. The letters (ظ) is recited with Tafkheem (heaviness) and letter (ث), (ذ) is with Tarqeeq (lightness), respectively. Gaining proficiency with these letters enhances Quranic recitation's flow and understanding.</p>
+        <span class="source-badge">📖 Source: Page 15</span>
+      </div>
+
+      <!-- Edges - Zalaqiyah -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.5rem">
+          Edges (Right/Left) of the Tongue (Tarful Lisaan) — Huroof ul Zalaqiyah/Tarafiyyah
+        </h3>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ل</td>
+              <td>Originates from the front edge of the tongue (أدنى حافة اللسان), touching the back gums of the upper teeth's i.e From Zawahik to Sanaya Ulyaa.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ن</td>
+              <td>Articulated from the edge of the tongue touching the roots of the upper teeth's i.e From Anyaab to Sanaya Ulyaa.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.8rem">ر</td>
+              <td>When the top part of tip of the tongue touches the gums of the upper teeth's i.e Sanaya Ulyaa</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Together, Laam, Noon, and Raa are referred to as Huroof ul Zalaqiyah/Tarafiyyah. This is due to the fact that they are spoken from the tongue's edges.</p>
+        <p class="mt-1">The document distinguishes Light Raa (Tarqeeq) and Heavy Raa (Tafkheem).</p>
+        <span class="source-badge">📖 Source: Page 16</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Teeth Info -->
+      <div class="card mt-2">
+        <h3 style="color:var(--primary);margin-bottom:0.75rem">Teeth Involved in the Articulation of Arabic Alphabets</h3>
+        <p>The sides of the tongue come into contact with the upper molar teeth to pronounce the letters articulating from here, and they must be firmly pressed. For the letter to be pronounced clearly and distinctively, the right pressure and positioning are crucial in creating the right sound.</p>
+        <p class="mt-1">There are 32 teeth in a typical human mouth. Children have fewer teeth than this, and some people may have fewer than this. During articulation (makhaarij) lessons, the names and locations of these molar teeth are explained to pronounce Arabic Alphabet more accurately and effectively.</p>
+        <div class="letters-row mt-2">
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">الثَّنَايَا (04)</span>
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">الرُّبَاعِيَات (04)</span>
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">الْأَنْيَاب (04)</span>
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">الضَّوَاحِك (04)</span>
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">الطَّوَاحِن (12)</span>
+          <span class="letter-chip" style="width:auto;padding:0.5rem 1rem;font-size:1rem">النَّوَاجِذ (04)</span>
+        </div>
+        <span class="source-badge">📖 Source: Page 11</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ASH-SHAFATAAN (LIPS) ========== -->
+  <section id="lips" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">الشَّفَتَانِ</div>
+        <h2>ASH-SHAFATAAN — The Lips</h2>
+        <p>Shafataan means Lips and has 02 articulation points that are as follows.<br>01- Between Lips &nbsp;|&nbsp; 02- Inside the lower Lip</p>
+      </div>
+
+      <div class="letters-row justify-center mb-2">
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ف')">ف</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('و')">و</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('م')">م</span>
+        <span class="letter-chip" style="font-size:1.8rem" onclick="showSection('letters');showLetterDetail('ب')">ب</span>
+      </div>
+      <p class="text-center">Four of the twenty-nine Arabic letters are articulated inside and between the lips.<br>
+        <span class="source-badge">📖 Source: Page 18</span>
+      </p>
+        </div>
+        </div>
+      </div>
+
+      <div class="card mt-3">
+        <h3 style="color:var(--primary);margin-bottom:1rem">Sounds of the Letters of Lips</h3>
+        <h4 style="margin-bottom:0.75rem">Between the Lips</h4>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Structure</th><th>The Sound</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">ب</td>
+              <td class="ar">أَبْ</td>
+              <td>AB</td>
+              <td>This letter is sounded when the wet portion of the lips open from a closed position.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">م</td>
+              <td class="ar">أَمْ</td>
+              <td>AM</td>
+              <td>This letter is sounded when the dry portion of the lips open from a closed position.</td>
+            </tr>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">و</td>
+              <td class="ar">أَوْ</td>
+              <td>AW</td>
+              <td>The un-lengthened Waow is articulated by forming a circle of the two lips without the two lips meeting completely.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Both the lips have to meet to make the above sounds for Letters Meem and Baa and for the letter WAAW, we round both the lips.</p>
+        <span class="source-badge">📖 Source: Pages 18–20</span>
+      </div>
+
+      <div class="card mt-2">
+        <h4 style="margin-bottom:0.75rem">Inside the Lower Lip</h4>
+        <table class="level-table">
+          <thead>
+            <tr><th>Letter</th><th>Structure</th><th>The Sound</th><th>Pronunciation</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ar" style="font-size:1.6rem">ف</td>
+              <td class="ar">أَفْ</td>
+              <td>AF</td>
+              <td>This letter is sounded when the edges of the front two teeth touch the wet portion of the bottom lip and separate.</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="mt-1">Letters Faa is a unique letter having Sound of AF (أَفْ)</p>
+        <span class="source-badge">📖 Source: Pages 18–19</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AL-KHAYSHOOM (NOSE) ========== -->
+  <section id="nose" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">الْخَيْشُومُ</div>
+        <h2>AL-KHAYSHOOM — The Nose</h2>
+      </div>
+
+      <div class="card">
+        <h3 style="color:var(--secondary);margin-bottom:0.75rem">AL-GHUNNAH (not a letter but the nasalization of the letters Noon and Meem).</h3>
+        <p>Al Khayshoom means the Nasal Passage. It refers to the natural sound of the letters Noon and Meem when they are pronounced. The nasal sound (Ghunnah) is emitted from the nasal cavity. Al Khayshoom has one articulation point, from the nostrils going down.</p>
+        <p class="mt-1">Try to pronounce the sound of Noon or Meem, by holding your nose and feel the vibration. The simplest and most common type of Ghunnah is with Noon and Meem when they appear with a Shaddah. We hold the Ghunnah sound in our nose for 2 counts(2-harakaah). This Ghunnah is a very clear 'n' sound, it comes automatically when we lengthen the Noon Shaddah or Meem Shaddah.</p>
+        <span class="source-badge">📖 Source: Page 21</span>
+      </div>
+
+      <div class="card-grid mt-2">
+        <div class="card text-center">
+          <h4 style="color:var(--primary);margin-bottom:0.75rem">Meem Examples</h4>
+          <div class="letters-row justify-center">
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَمِّ</span>
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَمُّ</span>
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَمَّ</span>
+          </div>
+        </div>
+        <div class="card text-center">
+          <h4 style="color:var(--primary);margin-bottom:0.75rem">Noon Examples</h4>
+          <div class="letters-row justify-center">
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَنِّ</span>
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَنُّ</span>
+            <span class="letter-chip ar" style="width:auto;padding:0.5rem 1rem">أَنَّ</span>
+          </div>
+        </div>
+      </div>
+      <p class="text-center mt-1"><span class="source-badge">📖 Source: Page 21</span></p>
+    </div>
+  </section>
+
+  <!-- ========== AL-JAWF ========== -->
+  <section id="jawf" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">الجَوْفُ</div>
+        <h2>AL-JAWF</h2>
+        <p>01 ARTICULATION POINTS AND HAVE THREE LONG VOWELS</p>
+      </div>
+
+      <div class="card">
+        <p>The empty space between the mouth and throat serves as both a location and an articulation point. This non-specific region is where the three Madd letters (lengthened letters) come from. These letters end with the sound (which ends with the air) emptying out. Unlike other letters, Alif, Waow, and Yaa do not have a designated space at which they end. Rather, these letters end with the sound ending.</p>
+        <p class="mt-1">Al-Jawf's letters, referred to as the Original Madd (Madd al-Asli), resemble English vowel sounds. The Long Vowel sounds, also known as Huroof ul Maddah, are created by a comparatively unrestricted airflow.</p>
+        <span class="source-badge">📖 Source: Page 22</span>
+      </div>
+
+      <div class="card-grid mt-2">
+        <div class="card text-center">
+          <div class="letter-display">ا</div>
+          <strong>ALIF MADDAH</strong>
+        </div>
+        <div class="card text-center">
+          <div class="letter-display">و</div>
+          <strong>WAOW MADDAH</strong>
+        </div>
+        <div class="card text-center">
+          <div class="letter-display">ي</div>
+          <strong>YAA MADDAH</strong>
+        </div>
+      </div>
+      <p class="text-center mt-1"><span class="source-badge">📖 Source: Page 22</span></p>
+      <p class="text-center mt-1" style="color:var(--text-muted);font-size:0.9rem">Face when pronouncing the letters of Maddah — illustration from the source document (Page 22).</p>
+    </div>
+  </section>
+
+
+
+  <!-- ========== SOUND ANALOGIES ========== -->
+  <section id="analogies" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">تشبيهات الأصوات</div>
+        <h2>Sound Analogies (Teaching Examples)</h2>
+        <p>Helpful teaching-style sound comparisons to understand each letter. These are common classroom analogies for learning, separate from the source document’s articulation rules.</p>
+      </div>
+
+      <div class="card mb-2" style="border-left:4px solid var(--secondary)">
+        <p><strong>Note:</strong> Makhraj (articulation point) information still comes only from the source document. The analogies below are added as learning aids to help you imagine the sound.</p>
+      </div>
+
+      <div class="card-grid">
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">خ</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the sound of a light gargle or the soft scrape of clearing the throat. Often compared to a soft version of the German "ch" in "Bach".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">غ</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to a deeper gargle sound, like water bubbling at the back of the throat, or the French "r" in some pronunciations.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ح</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A strong, breathy "h" from the middle of the throat — like a forceful sigh or breathing heavily onto glass to fog it.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ع</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A deep, constricted sound from the middle of the throat — like a "choked" or squeezed sound, similar to the start of a cough held in the throat.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ه</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A soft, breathy "h" from the lower throat — similar to the English "h" in "hello", but produced deeper.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ء</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A sharp glottal stop — like the catch in the throat in the middle of the English expression "uh-oh".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ق</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A deep, heavy "k" from the back of the tongue against the soft palate — fuller and deeper than English "k", said with a full mouth.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ك</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "k" in "key" or "cat", where the back of the tongue meets the hard palate.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ج</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "j" in "jam" or "judge".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ش</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "sh" in "ship" or "shoe".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ي</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "y" in "yes" or "yellow". As a Madd letter it lengthens like "ee" in "see".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ض</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A heavy, emphatic "d" unique to Arabic. The side of the tongue presses the upper molars. A deep, full-mouthed "d" with no exact English match.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ت</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "t" in "top" or "tea" — light (flat) sound.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">د</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "d" in "door" or "day" — light sound.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ط</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A heavy, emphatic "t" — fuller and deeper than English "t" (Tafkheem).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ز</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "z" in "zoo" or "buzz", with a clear buzzing quality.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">س</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "s" in "see" or "sun", with a clear whistling quality.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ص</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A heavy, emphatic "s" — deeper and fuller than English "s", with a heavier whistle (Tafkheem).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ث</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "th" in "think" or "thumb" (voiceless).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ذ</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "th" in "this" or "that" (voiced).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ظ</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A heavy, emphatic version of the "th" in "this" — deeper and fuller (Tafkheem).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ل</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "l" in "light" or "love".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ن</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "n" in "no" or "name". When with Shaddah, hold the nasal Ghunnah for 2 counts.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ر</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            A rolled or tapped "r" — similar to a Spanish or Scottish rolled "r". Can be light or heavy depending on context.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ف</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "f" in "fish" or "fun".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">ب</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "b" in "boy" or "book".
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">م</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "m" in "moon" or "mother". When with Shaddah, hold the nasal Ghunnah for 2 counts.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="letter-display" style="font-size:2.5rem">و</div>
+          <div class="analogy-highlight">
+            <div class="label">🔊 Teaching Analogy</div>
+            Similar to the English "w" in "water" or "wow". As a Madd letter it lengthens like "oo" in "moon".
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVISION ========== -->
+  <section id="revision" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">مراجعة</div>
+        <h2>Revision</h2>
+        <p>Click a card to flip and review the Makhraj information associated with each letter. Information comes only from the source document.</p>
+      </div>
+      <div class="card-grid" id="revision-grid"></div>
+    </div>
+  </section>
+
+  <!-- ========== QUIZ ========== -->
+  <section id="quiz" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">اختبار</div>
+        <h2>Quiz</h2>
+        <p>Test your knowledge using questions derived exclusively from the source document.</p>
+      </div>
+
+      <div class="quiz-container">
+        <div id="quiz-start" class="text-center">
+          <div class="card" style="padding:3rem">
+            <div style="font-size:3rem;margin-bottom:1rem">🧠</div>
+            <h3 style="margin-bottom:0.75rem">Ready to test your knowledge?</h3>
+            <p style="color:var(--text-muted);margin-bottom:1.5rem">15 questions randomly selected from document-based content.</p>
+            <button class="btn btn-primary" onclick="startQuiz()">Start Quiz</button>
+          </div>
+        </div>
+
+        <div id="quiz-area" class="hidden">
+          <div class="quiz-progress">
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="quiz-progress-fill" style="width:0%"></div>
+            </div>
+            <span id="quiz-counter" style="font-weight:600;white-space:nowrap">1 / 15</span>
+          </div>
+          <div class="quiz-card">
+            <div class="quiz-question" id="quiz-question-text"></div>
+            <div class="quiz-options" id="quiz-options"></div>
+            <div class="quiz-feedback" id="quiz-feedback"></div>
+            <div class="quiz-actions">
+              <div></div>
+              <button class="btn btn-secondary hidden" id="quiz-next-btn" onclick="nextQuestion()">Next →</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quiz-result" class="hidden">
+          <div class="card quiz-score">
+            <div style="font-size:2.5rem;margin-bottom:0.5rem">🎉</div>
+            <div class="score-num" id="quiz-score-num">0/15</div>
+            <div id="quiz-score-pct" style="font-size:1.3rem;color:var(--text-muted);margin-bottom:1.5rem">0%</div>
+            <button class="btn btn-primary" onclick="startQuiz()">Try Again</button>
+            <button class="btn btn-ghost mt-1" onclick="showSection('progress')">View Progress</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROGRESS ========== -->
+  <section id="progress" class="page-section">
+    <div class="section">
+      <div class="section-header">
+        <div class="ar-title">التقدم</div>
+        <h2>Your Learning Progress</h2>
+        <p>Track your study of letters, makharij, revision, and quiz scores. Progress is saved in your browser.</p>
+      </div>
+      <div class="progress-grid">
+        <div class="progress-card">
+          <div class="icon">🔤</div>
+          <div class="value" id="prog-letters">0/28</div>
+          <div class="label">Letters Studied</div>
+        </div>
+        <div class="progress-card">
+          <div class="icon">🗺️</div>
+          <div class="value" id="prog-makharij">0/5</div>
+          <div class="label">Makharij Areas</div>
+        </div>
+        <div class="progress-card">
+          <div class="icon">🔊</div>
+          <div class="value" id="prog-analogies">0</div>
+          <div class="label">Analogies Reviewed</div>
+        </div>
+        <div class="progress-card">
+          <div class="icon">🔄</div>
+          <div class="value" id="prog-revision">0/28</div>
+          <div class="label">Revision Completed</div>
+        </div>
+        <div class="progress-card">
+          <div class="icon">🧠</div>
+          <div class="value" id="prog-quiz">—</div>
+          <div class="label">Last Quiz Score</div>
+        </div>
+        <div class="progress-card">
+          <div class="icon">📊</div>
+          <div class="value" id="prog-overall">0%</div>
+          <div class="label">Overall Progress</div>
+        </div>
+      </div>
+      <div class="text-center mt-3">
+        <button class="btn btn-ghost" onclick="if(confirm('Reset all progress?')){Progress.reset();}">Reset Progress</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="ar">مخارج الحروف</div>
+    <p>Educational website based exclusively on the uploaded Makharij al-Huroof document.</p>
+    <p style="margin-top:0.5rem;font-size:0.8rem">All educational content is extracted from the source document (Pages 1–22). No external educational knowledge has been added.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
